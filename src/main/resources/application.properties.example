@@ -1,5 +1,3 @@
-# Neon Database Configuration for API Application
-
 # Application properties for the API application
 spring.application.name=api
 
